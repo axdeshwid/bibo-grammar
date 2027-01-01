@@ -14,6 +14,8 @@ and f-strings, numbers, `true`/`false`/`null`, keywords including `raise`,
 built-in functions (including the v2.2 test helpers), module members, function
 calls and operators.
 
+The grammar tracks Bibo 2.12.0 and highlights power assignment (`**=`) alongside exponentiation (`**`).
+
 ## Use in VS Code
 
 The grammar is bundled with the Bibo VS Code extension (`tools/vscode/` in the
